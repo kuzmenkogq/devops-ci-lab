@@ -1,7 +1,5 @@
 # Лабораторна робота 3: Continuous Integration на прикладі GitHub Actions
 
-**Виконав:** Кузьменко Георгій, група ІСТ-23-1
-
 На основі репозиторію [dandrushko/python-lab](https://github.com/dandrushko/python-lab) для власного Python-проєкту налаштовано CI. Після кожного `git push` у гілку `main` GitHub Actions запускає тести, збирає Docker-образ і завантажує його на Docker Hub.
 
 ## Проєкт
